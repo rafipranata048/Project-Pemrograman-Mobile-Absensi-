@@ -1,7 +1,3 @@
-// Edge Function: check-in
-// Validasi absen di SERVER. Klien tidak dipercaya.
-// @ts-nocheck  (file ini berjalan di Deno/Supabase, bukan di React Native)
-// Urutan: login -> versi (426) -> jarak -> mock/akurasi -> data basi -> simpan (1x per hari).
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const CORS = {
